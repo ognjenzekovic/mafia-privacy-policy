@@ -4,136 +4,153 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Privacy Policy — Mafia Party Game</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg: #0f0e0c;
-      --surface: #1a1815;
-      --border: #2e2b27;
-      --text: #e8e2d9;
-      --muted: #8a8078;
-      --accent: #c9a96e;
-      --accent-dim: #7a5f35;
+      --bg:          #091A1C;
+      --surface:     #132426;
+      --card:        #0F2729;
+      --border:      #1E3C3F;
+      --text:        #FFFFFF;
+      --muted:       #3A6066;
+      --muted-light: #6A9A9E;
+      --accent:      #A75BDC;
+      --accent-light:#C48FE8;
     }
 
     body {
       background: var(--bg);
       color: var(--text);
-      font-family: 'Source Serif 4', Georgia, serif;
-      font-weight: 300;
-      font-size: 16px;
-      line-height: 1.8;
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
       min-height: 100vh;
     }
 
     .page {
-      max-width: 720px;
+      max-width: 680px;
       margin: 0 auto;
-      padding: 60px 24px 80px;
+      padding: 56px 24px 80px;
     }
 
     header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 36px;
-      margin-bottom: 48px;
+      border-bottom: 0.5px solid var(--border);
+      padding-bottom: 32px;
+      margin-bottom: 44px;
     }
 
     .app-label {
-      font-family: 'Source Serif 4', serif;
       font-size: 11px;
-      letter-spacing: 0.2em;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 14px;
+      color: var(--accent-light);
+      margin-bottom: 12px;
+      font-weight: 500;
     }
 
     h1 {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(2rem, 6vw, 3rem);
-      font-weight: 600;
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      font-weight: 700;
       color: var(--text);
-      line-height: 1.15;
-      margin-bottom: 16px;
+      line-height: 1.2;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
     }
 
     .meta {
       font-size: 13px;
-      color: var(--muted);
-      font-style: italic;
+      color: var(--muted-light);
     }
 
     section {
-      margin-bottom: 40px;
+      margin-bottom: 36px;
     }
 
     h2 {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.15rem;
+      font-size: 11px;
       font-weight: 600;
-      color: var(--accent);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent-light);
       margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      border-bottom: 0.5px solid var(--border);
     }
 
     p {
-      margin-bottom: 14px;
-      color: #cfc9bf;
+      margin-bottom: 12px;
+      color: #97B8BC;
     }
 
     ul {
       list-style: none;
-      margin: 12px 0 14px 0;
+      margin: 10px 0 12px 0;
       padding: 0;
+      background: var(--card);
+      border: 0.5px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
     }
 
     ul li {
-      padding: 6px 0 6px 20px;
+      padding: 10px 16px;
       position: relative;
-      color: #cfc9bf;
+      color: #97B8BC;
+      border-bottom: 0.5px solid var(--border);
+      padding-left: 36px;
+      font-size: 14px;
     }
 
+    ul li:last-child { border-bottom: none; }
+
     ul li::before {
-      content: '—';
+      content: '';
       position: absolute;
-      left: 0;
-      color: var(--accent-dim);
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: 0.7;
     }
 
     a {
-      color: var(--accent);
+      color: var(--accent-light);
       text-decoration: none;
-      border-bottom: 1px solid var(--accent-dim);
+      border-bottom: 1px solid rgba(167, 91, 220, 0.3);
       transition: border-color 0.2s, color 0.2s;
     }
 
     a:hover {
-      color: #e0c08a;
-      border-color: var(--accent);
+      color: #fff;
+      border-color: var(--accent-light);
     }
 
     .contact-box {
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      padding: 20px 24px;
-      margin-top: 16px;
+      border: 0.5px solid var(--border);
+      border-left: 2px solid var(--accent);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-top: 14px;
     }
 
     .contact-box p {
       margin: 0;
       font-size: 14px;
+      color: #97B8BC;
     }
 
     footer {
-      margin-top: 60px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 0.5px solid var(--border);
       font-size: 12px;
-      color: var(--muted);
-      font-style: italic;
+      color: var(--muted-light);
     }
   </style>
 </head>
@@ -186,13 +203,13 @@
 
     <section>
       <h2>Data Retention Policy</h2>
-      <p>The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you would like the Service Provider to delete User Provided data, please contact them at <a href="mailto:zekovicognjen753@gmail.com">zekovicognjen753@gmail.com</a> and they will respond in a reasonable time.</p>
+      <p>The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you would like the Service Provider to delete User Provided data, please contact them at <a href="/cdn-cgi/l/email-protection#027867696d746b616d656c68676c35373142656f636b6e2c616d6f"><span class="__cf_email__" data-cfemail="ff859a949089969c909891959a91c8caccbf98929e9693d19c9092">[email&#160;protected]</span></a> and they will respond in a reasonable time.</p>
     </section>
 
     <section>
       <h2>Children</h2>
       <p>The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13. The Application does not address anyone under the age of 13.</p>
-      <p>The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. If it is discovered that a child under 13 has provided personal information, it will be immediately deleted from their servers. If you are a parent or guardian and you are aware that your child has provided personal information, please contact the Service Provider at <a href="mailto:zekovicognjen753@gmail.com">zekovicognjen753@gmail.com</a>.</p>
+      <p>The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. If it is discovered that a child under 13 has provided personal information, it will be immediately deleted from their servers. If you are a parent or guardian and you are aware that your child has provided personal information, please contact the Service Provider at <a href="/cdn-cgi/l/email-protection#641e010f0b120d070b030a0e010a535157240309050d084a070b09"><span class="__cf_email__" data-cfemail="304a555b5f4659535f575e5a555e07050370575d51595c1e535f5d">[email&#160;protected]</span></a>.</p>
     </section>
 
     <section>
@@ -212,15 +229,4 @@
 
     <section>
       <h2>Contact Us</h2>
-      <p>If you have any questions regarding privacy while using the Application, or have questions about our practices, please contact the Service Provider:</p>
-      <div class="contact-box">
-        <p>📧 <a href="mailto:zekovicognjen753@gmail.com">zekovicognjen753@gmail.com</a></p>
-      </div>
-    </section>
-
-    <footer>
-      <p>This privacy policy was last updated on March 21, 2026.</p>
-    </footer>
-  </div>
-</body>
-</html>
+      <p>If you have any questions regarding privacy while using the Application, or have questions about our practices, please contact the S
